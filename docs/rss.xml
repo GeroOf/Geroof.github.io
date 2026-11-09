@@ -3,7 +3,7 @@
   <channel>
     <title>GeroOf MyPage.</title>
     <link>https://geroof.github.io/</link>
-    <description>GeroOfの個人ブログ。ソフトウェア開発の記録、技術書の読書メモ、年ごとの振り返りや時事の考察を掲載しています。</description>
+    <description>GeroOfの個人ブログ。適当に何か書いてます。</description>
     <atom:link href="https://geroof.github.io/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>テクノロジカル・リパブリック　国家、軍事力、テクノロジーの未来</title>
