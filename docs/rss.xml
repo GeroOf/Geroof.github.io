@@ -6,6 +6,12 @@
     <description>GeroOfの個人ブログ。適当に何か書いてます。</description>
     <atom:link href="https://geroof.github.io/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>2026年の技術的振り返り</title>
+      <link>https://geroof.github.io/posts/2026-12-31-post/</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026年に仕事や個人の活動で触れた技術を一覧にした振り返り</description>
+    </item>
+    <item>
       <title>テクノロジカル・リパブリック　国家、軍事力、テクノロジーの未来</title>
       <link>https://geroof.github.io/posts/2026-09-13-post/</link>
       <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
